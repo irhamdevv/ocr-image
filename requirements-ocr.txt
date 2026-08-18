@@ -1,0 +1,5 @@
+-r requirements.txt
+paddleocr>=3,<4
+paddlepaddle>=3.3,<4
+# Untuk server NVIDIA, ganti paddlepaddle dengan paddlepaddle-gpu yang sesuai
+# versi CUDA berdasarkan https://www.paddlepaddle.org.cn/install/quick
